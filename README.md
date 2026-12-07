@@ -18,6 +18,14 @@ Currently contributing to a **multi-country digital signature and document manag
 
 ---
 
+## Current project: Veylsku
+
+Compare ecommerce catalog releases locally. Review missing products, complete baseline brand losses and price changes before a migration or client handoff. Catalog files stay in your environment.
+
+[Free browser review](https://veylsku.delightfulflamingo5.chatgpt.site/?utm_source=directory#workspace) · [Reproducible synthetic example](https://github.com/albertoGomezB/veylsku) · [Agency toolkit](https://veylsku.delightfulflamingo5.chatgpt.site/agency.html?utm_source=directory)
+
+---
+
 ## ☁️ Cloud & Architecture Expertise  
 
 - **Languages & Frameworks** — Java 21 · Spring Boot 3 · REST APIs · Microservices  
