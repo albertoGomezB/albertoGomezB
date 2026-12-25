@@ -22,7 +22,7 @@ Currently contributing to a **multi-country digital signature and document manag
 
 Compare ecommerce catalog releases locally. Review missing products, complete baseline brand losses and price changes before a migration or client handoff. Catalog files stay in your environment.
 
-[Free browser review](https://veylsku.delightfulflamingo5.chatgpt.site/?utm_source=directory#workspace) · [Reproducible synthetic example](https://github.com/albertoGomezB/veylsku) · [Agency toolkit](https://veylsku.delightfulflamingo5.chatgpt.site/agency.html?utm_source=directory)
+[Free interactive demo](https://veylsku.delightfulflamingo5.chatgpt.site/?sample=brand&utm_source=directory) · [Reproducible synthetic example](https://github.com/albertoGomezB/veylsku) · [Agency toolkit](https://veylsku.delightfulflamingo5.chatgpt.site/agency.html?utm_source=directory)
 
 ---
 
